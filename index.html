@@ -13,18 +13,40 @@
   <meta property="og:description" content="Duendes, folklore, superstición, pensamiento mágico, psicología, arte y cultura popular desde una mirada documentada y latinoamericana.">
   <meta property="og:url" content="https://mundomagico.art/">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": "https://mundomagico.art/#website",
-    "name": "Mundo Mágico",
-    "url": "https://mundomagico.art/",
-    "inLanguage": "es",
-    "description": "Centro latinoamericano de conocimiento sobre duendes, folklore, psicología, superstición, arte y cultura popular.",
-    "about": ["duendes","hadas","folklore latinoamericano","pensamiento mágico","superstición","psicología de la creencia","arte y artesanía","cultura popular"]
-  }
-  </script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://observatorioculturalindependiente.org/#organization",
+      "name": "Observatorio Cultural Independiente",
+      "alternateName": "OCI",
+      "url": "https://observatorioculturalindependiente.org/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mundomagico.art/#website",
+      "name": "Mundo Mágico",
+      "url": "https://mundomagico.art/",
+      "inLanguage": "es",
+      "description": "Centro latinoamericano de conocimiento sobre duendes, folklore, mitología comparada, psicología simbólica, arte y cultura contemporánea.",
+      "publisher": {
+        "@id": "https://observatorioculturalindependiente.org/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mundomagico.art/#webpage",
+      "url": "https://mundomagico.art/",
+      "name": "Mundo Mágico | Duendes, folklore, psicología, arte y cultura",
+      "isPartOf": {
+        "@id": "https://mundomagico.art/#website"
+      },
+      "dateModified": "2026-12-07",
+      "inLanguage": "es"
+    }
+  ]
+}</script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Ir al contenido</a>
